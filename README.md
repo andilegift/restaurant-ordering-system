@@ -170,6 +170,6 @@ Test the system with:
 3. **Edge cases**: Zero quantity, maximum quantity
 4. **File operations**: Check `orders.txt` creation
 
-## 📄 License
+## Developer
 
-MIT License
+[**Andile Gift Shabalala**](https://www.linkedin.com/in/andile-gift-shabalala-2345bb313/)
